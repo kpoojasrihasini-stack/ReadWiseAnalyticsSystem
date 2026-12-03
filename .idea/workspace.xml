@@ -4,21 +4,7 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="64c5519a-f791-4b02-8b9e-bb158f467c59" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/ReadWise.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/readwise/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/readwise/analytics.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/readwise/external_data.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/readwise/input_handler.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/readwise/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/readwise/models.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/readwise/sample_data.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/readwise/test_analytics.py" afterDir="false" />
-    </list>
+    <list default="true" id="64c5519a-f791-4b02-8b9e-bb158f467c59" name="Changes" comment="initial commit" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -33,6 +19,77 @@
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "kpoojasrihasini-stack"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/kpoojasrihasini-stack/ReadWiseAnalyticsSystem.git",
+    "accountId": "f8a6a213-7b7d-4969-8f1b-96ae242bd785"
+  }
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000645152612648" />
+      <entry key="MS500" value="1.1451921707826036" />
+      <entry key="S2" value="1.6801566611418794" />
+      <entry key="S5" value="2.317131558940739" />
+      <entry key="S10" value="2.897682209838522" />
+      <entry key="S30" value="3.549212314212063" />
+      <entry key="S60" value="3.762024439487959" />
+      <entry key="M2" value="3.8787475041522748" />
+      <entry key="M5" value="4.120577640220711" />
+      <entry key="M10" value="4.897821131835899" />
+      <entry key="M15" value="5.604124366209882" />
+      <entry key="M30" value="6.8384053053366785" />
+      <entry key="H1" value="7.768589962833528" />
+      <entry key="H2" value="8.341162444610234" />
+      <entry key="H4" value="8.6590258406252" />
+      <entry key="D1" value="8.941495992033314" />
+      <entry key="W1" value="8.991600318818142" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9138895946384609" />
+      <entry key="MS500" value="1.1243437539567307" />
+      <entry key="S2" value="1.6721209589568573" />
+      <entry key="S5" value="2.312537255246181" />
+      <entry key="S10" value="2.8947462534305552" />
+      <entry key="S30" value="3.5479930871889165" />
+      <entry key="S60" value="3.7613754162350475" />
+      <entry key="M2" value="3.8784120310814747" />
+      <entry key="M5" value="4.120425087673232" />
+      <entry key="M10" value="4.897709281806044" />
+      <entry key="M15" value="5.604027904107027" />
+      <entry key="M30" value="6.838337842534338" />
+      <entry key="H1" value="7.768548963320812" />
+      <entry key="H2" value="8.341139704981549" />
+      <entry key="H4" value="8.65901384868928" />
+      <entry key="D1" value="8.941493901201104" />
+      <entry key="W1" value="8.991600017791635" />
+    </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 1,
@@ -56,7 +113,8 @@
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
   }
 }]]></component>
   <component name="SharedIndexes">
@@ -74,12 +132,34 @@
       <option name="presentableId" value="Default" />
       <updated>1796222461425</updated>
       <workItem from="1796222462580" duration="45000" />
-      <workItem from="1796273509574" duration="1912000" />
+      <workItem from="1796273509574" duration="2800000" />
     </task>
+    <task id="LOCAL-00001" summary="commit calcus">
+      <option name="closed" value="true" />
+      <created>1796275726682</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796275726682</updated>
+    </task>
+    <task id="LOCAL-00002" summary="initial commit">
+      <option name="closed" value="true" />
+      <created>1796277069462</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796277069462</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="commit calcus" />
+    <MESSAGE value="initial commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="initial commit" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/ReadWise$main.coverage" NAME="main Coverage Results" MODIFIED="1796274847490" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/readwise" />
